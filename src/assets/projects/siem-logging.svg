@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Log streams flowing into a data store">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16202d"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#4fd1e0" stroke-opacity=".07"/></pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4fd1e0" stop-opacity=".22"/><stop offset="1" stop-color="#4fd1e0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/><rect width="800" height="500" fill="url(#grid)"/><circle cx="400" cy="250" r="230" fill="url(#glow)"/>
+<g fill="none" stroke="#4fd1e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 150h170M150 210h220M150 270h140M150 330h200" stroke-opacity=".55"/>
+<path d="M330 150c60 0 60 100 140 100M380 210c40 0 40 40 90 40M300 270c80 0 80-20 170-20M360 330c60 0 60-80 110-80" stroke-opacity=".8" stroke-width="4"/>
+<ellipse cx="560" cy="170" rx="90" ry="28" fill="#0f1620"/>
+<path d="M470 170v160c0 16 40 28 90 28s90-12 90-28V170"/>
+<path d="M470 225c0 16 40 28 90 28s90-12 90-28M470 280c0 16 40 28 90 28s90-12 90-28" stroke-opacity=".6"/>
+</g></svg>
